@@ -1,0 +1,8 @@
+from redis.asyncio import Redis
+from app.core.config import settings
+
+redis_client = Redis.from_url(str(settings.redis_url), encoding="utf-8", decode_responses=True)
+
+
+async def get_redis() -> Redis:
+    yield redis_client

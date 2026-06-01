@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #28A745;
+  --color-primary-50: #F0FDF4;
+  --color-primary-100: #EBF7EE;
+  --color-primary-200: #C7EACF;
+  --color-primary-350: #93D5A1;
+  --color-primary-400: #62C076;
+  --color-primary-500: #28A745;
+  --color-primary-600: #28A745;
+  --color-primary-700: #1E8A38;
+  --color-primary-800: #19722C;
+  --color-primary-900: #135521;
+
+  --font-sans: 'Outfit', 'Inter', sans-serif;
+}
+
+:root {
+  --background: #F8FAFC;
+  --foreground: #0F172A;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar for premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Carousel/Swiper tweaks */
+.swiper-pagination-bullet-active {
+  background: #28A745 !important;
+  width: 24px !important;
+  border-radius: 4px !important;
+  transition: all 0.3s ease;
+}
+.swiper-button-next, .swiper-button-prev {
+  color: #28A745 !important;
+  background: white;
+  width: 40px !important;
+  height: 40px !important;
+  border-radius: 50%;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+}
+.swiper-button-next::after, .swiper-button-prev::after {
+  font-size: 16px !important;
+  font-weight: bold;
+}
